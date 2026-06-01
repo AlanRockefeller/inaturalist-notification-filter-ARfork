@@ -1,4 +1,4 @@
-# iNaturalist Notifications Filter Version 1.4
+# iNaturalist Notifications Filter Version 1.5
 
 A browser extension that fetches and displays your iNaturalist notifications with whitelist and blacklist filtering.
 
